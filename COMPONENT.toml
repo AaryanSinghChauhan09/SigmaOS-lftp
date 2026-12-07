@@ -1,0 +1,19 @@
+[component]
+name = "sigmaos-lftp"
+kind = "tool"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+description = "lftp mirror/transfer helper over FTP/SFTP/HTTP"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["ftp-transfer"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "Manual CLI verification; see script --help"
