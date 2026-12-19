@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lftp-maintenance
-description: Maintain SigmaOS-lftp (sigmaos): lftp mirror/transfer helper over FTP/SFTP/HTTP
+description: "Maintain SigmaOS-lftp (sigmaos): lftp mirror/transfer helper over FTP/SFTP/HTTP"
 ---
 
 # SigmaOS-lftp Maintenance & Parity Skill
