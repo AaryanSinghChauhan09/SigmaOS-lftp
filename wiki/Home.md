@@ -4,7 +4,7 @@ lftp mirror/transfer helper over FTP/SFTP/HTTP
 
 ## Overview
 
-`SigmaOS-lftp` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-lftp` — lftp mirror/transfer helper over FTP/SFTP/HTTP. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
