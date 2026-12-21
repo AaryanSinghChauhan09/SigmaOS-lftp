@@ -1,12 +1,8 @@
 # Changelog
 
-All notable changes to `SigmaOS-lftp` are documented in this file.
+## Unreleased
 
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
+### Changed
 
-## [Unreleased]
-
-### Added
-
-- Initial SigmaOS component implementation: lftp mirror/transfer helper over FTP/SFTP/HTTP
+- tools-sigmaos.sh: replace stub with working interconnect tool (2026-12-08, `9c513db`)
+- Initial component: SigmaOS-lftp (2026-12-06, `9244a75`)
