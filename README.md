@@ -2,8 +2,8 @@
 
 - **Description:** lftp mirror/transfer helper over FTP/SFTP/HTTP
 - **Kind:** tool
-- **Language:** Rust · **Maturity:** Beta
-- **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC + shell tool(s): `sigmaos-lftp`
+- **Language:** shell · **Maturity:** Beta
+- **Implementation:** shell tool(s): `sigmaos-lftp`
 - **Tests:** `tests/` present
 - **Provides:** `ftp-transfer`
 
@@ -26,10 +26,6 @@ Manual CLI verification; see script --help
 ## Quick start
 
 ```sh
-(no build recipe — see AGENTS.md)
-```
-
-```sh
 ./sigmaos-lftp --help
 ```
 
@@ -41,7 +37,8 @@ Manual CLI verification; see script --help
 ## Build & Test
 
 ```sh
-(no build recipe — see AGENTS.md)
+bash -n sigmaos-lftp
+./sigmaos-lftp
 ```
 
 ## Agent notes
