@@ -71,7 +71,7 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Description: lftp mirror/transfer helper over FTP/SFTP/HTTP
- lftp mirror/transfer helper over FTP/SFTP/HTTP
+ SigmaOS component: lftp mirror/transfer helper over FTP/SFTP/HTTP
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
