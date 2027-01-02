@@ -1,6 +1,7 @@
 ## SigmaOS-lftp
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-lftp — Development Plan
 - [lftp_Wiki](lftp_Wiki.md) — SigmaOS-lftp Component Wiki
 
 ## Fleet
