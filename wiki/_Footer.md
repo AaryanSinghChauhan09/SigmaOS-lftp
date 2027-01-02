@@ -1,0 +1,1 @@
+**SigmaOS-lftp** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-lftp) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-lftp/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
